@@ -48,3 +48,7 @@ Firebase ve PDF kitaplıkları CDN'den yüklenir. GitHub Pages kökünden yayın
 Nakliye ve ek gider ayrı göster/gizle seçeneklerine sahiptir. Her iki alana fiyat veya serbest metin (ör. Dahil) yazılabilir; yalnızca geçerli sayısal tutarlar toplamı etkiler. Önceki nakliye durumları ve tutarları açılışta korunur. Nakliye sonucu ticari şartlar yerine fiyat özetinde gösterilir. Kullanıcıya ait genel bilgilendirme metinleri otomatik değiştirilmez.
 A4 taraf bilgileri etiketli satırlara ayrıldı; uzun adresler ve e-postalar satır kırar. Fiyat, şartlar ve banka alanları daha okunaklıdır.
 QNB logo kaynağı: https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/logolar-ve-diger-gorseller (bankanın güncel kurumsal logosu).
+
+## İsteğe bağlı ihracat alanları ve PDF kalitesi
+Ürün başına GTİP, net/brüt ağırlık, koli/kasa adedi ve garanti; teklif genelinde müşteri referansı ve nakliye sigortası girilebilir. Belgede göster seçeneği kapalıyken alanlar saklanır fakat A4'e basılmaz; boş değerler görünmez. Sigorta metni toplamı değiştirmez, bedeli ayrıca ek gider olarak girilebilir. PDF çıktısı kayıpsız PNG ile masaüstünde 4x, mobilde 3x ölçekle hazırlanır; belge boyutu artabilir.
+
