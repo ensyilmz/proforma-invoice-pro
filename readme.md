@@ -52,3 +52,6 @@ QNB logo kaynağı: https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/logolar-ve-
 ## İsteğe bağlı ihracat alanları ve PDF kalitesi
 Ürün başına GTİP, net/brüt ağırlık, koli/kasa adedi ve garanti; teklif genelinde müşteri referansı ve nakliye sigortası girilebilir. Belgede göster seçeneği kapalıyken alanlar saklanır fakat A4'e basılmaz; boş değerler görünmez. Sigorta metni toplamı değiştirmez, bedeli ayrıca ek gider olarak girilebilir. PDF çıktısı kayıpsız PNG ile masaüstünde 4x, mobilde 3x ölçekle hazırlanır; belge boyutu artabilir.
 
+
+## Otomatik 5. standart madde
+KDV ve nakliye kapalıyken özgün madde korunur. Fiyat tercihleri etkinleştirildiğinde KDV, nakliye durumu ve montaj şartı belge diline göre otomatik uyarlanır. Kullanıcının özelleştirdiği metinler değişmez. Fiyat hesaplaması değişmemiştir.
