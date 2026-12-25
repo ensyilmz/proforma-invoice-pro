@@ -43,3 +43,8 @@ Görseller küçültülerek saklanır. Firestore belge boyutunu aşan teklif kay
 Kaydedilen teklifler mevcut users/{uid}/proformas yolunu kullanır. Firma/sayaç meta verileri aynı kullanıcı koleksiyonunda _studio_company ve _studio_counter belgeleridir; arşiv listesi bunları göstermez. Mevcut sahiplik tabanlı Firestore izinleri korunur.
 Bulut işlemleri internet bağlantısı gerektirir. Firebase veya erişim hatası işlem mesajında gösterilir. Bu sürüm anonim Firebase verisi erişimi açmaz.
 Firebase ve PDF kitaplıkları CDN'den yüklenir. GitHub Pages kökünden yayınlanır; CNAME korunur. Favicon artık assets/favicon.svg dosyasıdır.
+
+## A4 belge ve ek gider güncellemesi
+Nakliye ve ek gider ayrı göster/gizle seçeneklerine sahiptir. Her iki alana fiyat veya serbest metin (ör. Dahil) yazılabilir; yalnızca geçerli sayısal tutarlar toplamı etkiler. Önceki nakliye durumları ve tutarları açılışta korunur. Nakliye sonucu ticari şartlar yerine fiyat özetinde gösterilir. Kullanıcıya ait genel bilgilendirme metinleri otomatik değiştirilmez.
+A4 taraf bilgileri etiketli satırlara ayrıldı; uzun adresler ve e-postalar satır kırar. Fiyat, şartlar ve banka alanları daha okunaklıdır.
+QNB logo kaynağı: https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/logolar-ve-diger-gorseller (bankanın güncel kurumsal logosu).
