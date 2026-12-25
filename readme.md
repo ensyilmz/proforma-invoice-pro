@@ -27,7 +27,7 @@ Türkçe, İngilizce, Almanca ve Hollandaca desteklenir. Dil değişiminde para 
 Yedi standart madde dört dilde hazırdır. İlk maddede {days} alanı ayrı Üretim ve teslimat süresi (iş günü) girdisiyle doldurulur.
 + Madde Ekle ile madde eklenir. Maddelerin dil sekmeleri teklifin dilini değiştirmez. Özel maddelerin çevirisini kullanıcı girer; seçili belge dilinde eksik metin varsa kayıt/PDF uyarır.
 Maddeleri Varsayılan Kaydet, düzenlenmiş maddeleri ve varsayılan süreyi hesabınıza saklar. Yeni teklifler bunları kullanır. Standartları Getir yalnız aktif teklifin maddelerini sıfırlar.
-5. standart madde KDV ve nakliye hariçtir. Teklif seçimleri bununla çelişirse kullanıcıya metni düzenlemesi için uyarı gösterilir. Yeni tekliflerde KDV başlangıçta kapalıdır.
+6. standart madde KDV ve nakliye tercihlerine göre otomatik uyarlanır; her ikisi kapalıysa özgün metin korunur. Yeni tekliflerde KDV başlangıçta kapalıdır.
 
 ## Fiyat ve çıktı
 
@@ -53,5 +53,7 @@ QNB logo kaynağı: https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/logolar-ve-
 Ürün başına GTİP, net/brüt ağırlık, koli/kasa adedi ve garanti; teklif genelinde müşteri referansı ve nakliye sigortası girilebilir. Belgede göster seçeneği kapalıyken alanlar saklanır fakat A4'e basılmaz; boş değerler görünmez. Sigorta metni toplamı değiştirmez, bedeli ayrıca ek gider olarak girilebilir. PDF çıktısı kayıpsız PNG ile masaüstünde 4x, mobilde 3x ölçekle hazırlanır; belge boyutu artabilir.
 
 
-## Otomatik 5. standart madde
+## Otomatik 6. standart madde
 KDV ve nakliye kapalıyken özgün madde korunur. Fiyat tercihleri etkinleştirildiğinde KDV, nakliye durumu ve montaj şartı belge diline göre otomatik uyarlanır. Kullanıcının özelleştirdiği metinler değişmez. Fiyat hesaplaması değişmemiştir.
+
+5. ve 6. standart maddeler yer değiştirdi. Mevcut taslak ve arşiv kayıtlarında sabit madde kimlikleri korunarak yeni sıra uygulanır. 6. ve 7. maddeler normal yazı boyutunu korur ve gerektiğinde satır kırar.
